@@ -1,0 +1,6 @@
+{
+  "name": "CRM Holdout Integrity — YouTube Explainer",
+  "description": "Animated YouTube explainer video, interactive Sample Ratio Mismatch (SRM) calculator, and 5-step CRM holdout integrity checklist based on John Brown's lifecycle experimentation guide.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
